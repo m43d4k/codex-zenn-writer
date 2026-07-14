@@ -22,7 +22,13 @@ Zenn向け日本語技術記事の構成、執筆、推敲、文体レビュー�
 - 一人称、疑問形、感情語、短文を、話者性のために機械的に追加しない
 - 記事の目的に合わせて構成を決め、固定テンプレートを強制しない
 
-詳細な規則は[文体ルール](references/style-guide.md)に記載している。
+### Zenn形式
+
+- Front Matter、slug、記事ファイルの配置規則を確認する
+- Zenn固有記法、画像、埋め込み、Mermaidの制約を維持する
+- 対象リポジトリで利用できる場合はZenn CLIで表示を確認する
+
+詳細な規則は[文体ルール](references/style-guide.md)と[Zenn Markdownリファレンス](references/zenn-markdown.md)に記載している。
 
 ## 対象
 
@@ -72,11 +78,13 @@ $zenn-writer を使い、この記事を推敲する。
 zenn-writer/
 ├── SKILL.md
 └── references/
-    └── style-guide.md
+    ├── style-guide.md
+    └── zenn-markdown.md
 ```
 
 - [`SKILL.md`](SKILL.md): Skillの適用範囲と作業手順
 - [`references/style-guide.md`](references/style-guide.md): 執筆と推敲で使用する文体ルール
+- [`references/zenn-markdown.md`](references/zenn-markdown.md): Front Matter、Zenn固有記法、ファイル形式、確認項目
 
 ## ライセンス
 
